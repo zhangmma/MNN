@@ -1,0 +1,15 @@
+E:\code\MNN-master\cmake\KleidiAI.cmake
+E:\code\MNN-master\cmake\macros.cmake
+E:\code\MNN-master\CMakeLists.txt
+E:\code\MNN-master\express\CMakeLists.txt
+E:\code\MNN-master\source\backend\arm82\CMakeLists.txt
+E:\code\MNN-master\source\backend\cpu\arm\CMakeLists.txt
+E:\code\MNN-master\source\backend\cpu\CMakeLists.txt
+E:\code\MNN-master\source\backend\cpu\x86_x64\CMakeLists.txt
+E:\code\MNN-master\source\backend\opencl\CMakeLists.txt
+E:\code\MNN-master\source\backend\opengl\CMakeLists.txt
+E:\code\MNN-master\source\backend\vulkan\CMakeLists.txt
+E:\code\MNN-master\source\jni\CMakeLists.txt
+E:\code\MNN-master\tools\audio\CMakeLists.txt
+E:\code\MNN-master\tools\converter\CMakeLists.txt
+E:\code\MNN-master\tools\cpp\CMakeLists.txt

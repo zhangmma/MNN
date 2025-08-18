@@ -1,0 +1,400 @@
+{
+  "buildFiles": [
+    "E:\\code\\MNN-master\\cmake\\KleidiAI.cmake",
+    "E:\\code\\MNN-master\\cmake\\macros.cmake",
+    "E:\\code\\MNN-master\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\express\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\source\\backend\\arm82\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\source\\backend\\cpu\\arm\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\source\\backend\\cpu\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\source\\backend\\cpu\\x86_x64\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\source\\backend\\opencl\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\source\\backend\\opengl\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\source\\backend\\vulkan\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\source\\jni\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\tools\\audio\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\tools\\converter\\CMakeLists.txt",
+    "E:\\code\\MNN-master\\tools\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "D:\\sdk\\android-sdk_r24.4.1-windows\\android-sdk-windows\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "D:\\sdk\\android-sdk_r24.4.1-windows\\android-sdk-windows\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "GetMNNInfo::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "GetMNNInfo",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\GetMNNInfo",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "GpuInterTest.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "GpuInterTest.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\GpuInterTest.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "MNN::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNN",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so",
+      "runtimeFiles": []
+    },
+    "MNNARM64::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNNARM64"
+    },
+    "MNNCPU::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNNCPU"
+    },
+    "MNNCV::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNNCV"
+    },
+    "MNNCore::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNNCore"
+    },
+    "MNNMath::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNNMath"
+    },
+    "MNNTransform::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNNTransform"
+    },
+    "MNNUtils::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNNUtils"
+    },
+    "MNNV2Basic.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNNV2Basic.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\MNNV2Basic.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "MNN_Arm82::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNN_Arm82"
+    },
+    "MNN_CL::@f399ac930e932d6604b1": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNN_CL",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "MNN_Express::@5eb37d507d4501886560": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNN_Express",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "MNN_GL::@7c22fef36165ae852cfa": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNN_GL",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "MNN_Vulkan::@60768e6478b2bf4c587c": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "MNN_Vulkan",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "ModuleBasic.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "ModuleBasic.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\ModuleBasic.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "OpenCLProgramBuildTest.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "OpenCLProgramBuildTest.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\OpenCLProgramBuildTest.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "SequenceModuleTest.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "SequenceModuleTest.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\SequenceModuleTest.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "backendTest.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "backendTest.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\backendTest.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "checkDir.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "checkDir.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\checkDir.out",
+      "runtimeFiles": []
+    },
+    "checkFile.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "checkFile.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\checkFile.out",
+      "runtimeFiles": []
+    },
+    "checkInvalidValue.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "checkInvalidValue.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\checkInvalidValue.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "fuseTest::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "fuseTest",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\fuseTest",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "getPerformance.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "getPerformance.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\getPerformance.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "mergeInplaceForCPU::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "mergeInplaceForCPU",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\mergeInplaceForCPU",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "mnncore::@c5fdd661b660e84e96cc": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "mnncore",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\jni\\OFF\\arm64-v8a\\libmnncore.so",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "mobilenetTest.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "mobilenetTest.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\mobilenetTest.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "modelCompare.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "modelCompare.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\modelCompare.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "testModel.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "testModel.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\testModel.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "testModelWithDescribe.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "testModelWithDescribe.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\testModelWithDescribe.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "testModel_expr.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "testModel_expr.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\testModel_expr.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "testTrain.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "testTrain.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\testTrain.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "timeProfile.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "timeProfile.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\timeProfile.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    },
+    "winogradExample.out::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "winogradExample.out",
+      "output": "E:\\code\\MNN-master\\project\\android\\demo\\app\\build\\intermediates\\cxx\\Debug\\2z6w1lyf\\obj\\arm64-v8a\\winogradExample.out",
+      "runtimeFiles": [
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\vulkan\\OFF\\arm64-v8a\\libMNN_Vulkan.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opencl\\OFF\\arm64-v8a\\libMNN_CL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\source\\backend\\opengl\\OFF\\arm64-v8a\\libMNN_GL.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\express\\OFF\\arm64-v8a\\libMNN_Express.so",
+        "E:\\code\\MNN-master\\project\\android\\demo\\app\\.cxx\\Debug\\2z6w1lyf\\arm64-v8a\\OFF\\arm64-v8a\\libMNN.so"
+      ]
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "D:\\sdk\\android-sdk_r24.4.1-windows\\android-sdk-windows\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe",
+      "cppCompilerExecutable": "D:\\sdk\\android-sdk_r24.4.1-windows\\android-sdk-windows\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}
